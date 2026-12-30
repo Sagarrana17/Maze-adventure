@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for Maze Adventure (com.mazeadventure.labyrinth) — an offline-first 2D jungle maze puzzle game." />
+  <meta name="theme-color" content="#2A5D3B" />
+  <title>Privacy Policy — Maze Adventure</title>
+  <style>
+    :root {
+      --bg-deep: #2A5D3B;
+      --sky-top: #C5E8F2;
+      --sky-mid: #E3F3E4;
+      --surface: #FBF2DB;
+      --surface-elevated: #FFF8E8;
+      --surface-sand: #EED6A8;
+      --surface-soft: #EBF3DF;
+      --border: #A78B63;
+      --border-light: #C5A77B;
+      --ink: #3A2C21;
+      --text-primary: #2F241B;
+      --text-secondary: #594635;
+      --text-muted: #7A654F;
+      --text-light: #FFF9EC;
+      --wood-light: #D8AB76;
+      --wood-mid: #B88450;
+      --wood-dark: #7F542D;
+      --gold: #F0B63A;
+      --gold-light: #FFE082;
+      --gold-dark: #B87B12;
+      --emerald: #419655;
+      --emerald-dark: #2A6A39;
+      --cyan: #3B9BC2;
+      --cyan-dark: #226C8B;
+      --danger: #D44D3E;
+      --radius-sm: 10px;
+      --radius-md: 15px;
+      --radius-lg: 20px;
+      --shadow-card: 0 8px 22px rgba(43, 33, 24, 0.14);
+    }
+
+    [data-theme="night"] {
+      --sky-top: #182C23;
+      --sky-mid: #1F3A2D;
+      --surface: #26201A;
+      --surface-elevated: #2F271F;
+      --surface-sand: #3A3025;
+      --surface-soft: #223528;
+      --border: #6D5841;
+      --border-light: #534332;
+      --ink: #120D09;
+      --text-primary: #F7EEDB;
+      --text-secondary: #D9CCB4;
+      --text-muted: #B0A088;
+      --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.42);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-primary);
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 36%, var(--bg-deep) 100%);
+      background-attachment: fixed;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .read-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--emerald));
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    .page-wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    /* Hero Wood Sign Banner */
+    .hero {
+      background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%);
+      border: 3px solid var(--ink);
+      border-bottom-width: 7px;
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-card);
+      color: var(--text-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(42, 31, 22, 0.28);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 1.5px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 2px solid var(--ink);
+      border-bottom-width: 4px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-elevated);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 7px 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.12s ease, background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--gold-light);
+      color: #2A1F16;
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #2A1F16;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3.6vw, 2.45rem);
+      line-height: 1.18;
+      font-weight: 900;
+      text-shadow: 0 2px 0 rgba(42, 31, 22, 0.45);
+    }
+
+    .hero-sub {
+      margin: 0 0 18px;
+      font-size: 1.02rem;
+      color: #FFF6E0;
+      max-width: 68ch;
+      font-weight: 600;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      padding-top: 14px;
+      border-top: 2px dashed rgba(42, 31, 22, 0.35);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #FFF5D9;
+    }
+
+    .meta-strip code {
+      background: rgba(42, 31, 22, 0.25);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+    }
+
+    /* At-a-glance summary grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 2.5px solid var(--ink);
+      border-bottom-width: 5px;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .summary-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      font-size: 0.75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    .pill-green {
+      background: #D9F2DE;
+      color: #1F592C;
+    }
+
+    .pill-gold {
+      background: #FFEBB0;
+      color: #6B4705;
+    }
+
+    .pill-cyan {
+      background: #D7EFF8;
+      color: #19536B;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--text-primary);
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.48;
+    }
+
+    /* Main Layout: Sidebar TOC + Document */
+    .content-layout {
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .toc-card {
+      position: sticky;
+      top: 18px;
+      background: var(--surface);
+      border: 2.5px solid var(--ink);
+      border-bottom-width: 5px;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-link {
+      display: block;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.87rem;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1.5px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-link:hover {
+      background: var(--surface-sand);
+      color: var(--text-primary);
+    }
+
+    .toc-link.active {
+      background: var(--gold);
+      color: #2A1F16;
+      border-color: var(--ink);
+      font-weight: 900;
+    }
+
+    /* Policy Document Card */
+    .policy-doc {
+      background: var(--surface);
+      border: 2.5px solid var(--ink);
+      border-bottom-width: 6px;
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .policy-section {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 2px solid var(--border-light);
+      scroll-margin-top: 18px;
+    }
+
+    .policy-section:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 12px;
+      font-size: 1.24rem;
+      font-weight: 900;
+      color: var(--text-primary);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--emerald);
+      color: var(--text-light);
+      border: 2px solid var(--ink);
+      font-size: 0.85rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .policy-section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 7px;
+    }
+
+    .policy-section strong {
+      color: var(--text-primary);
+    }
+
+    .callout {
+      background: var(--surface-soft);
+      border: 2px solid var(--emerald-dark);
+      border-left-width: 6px;
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      margin: 14px 0;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .callout-warn {
+      background: var(--surface-elevated);
+      border-color: var(--gold-dark);
+    }
+
+    /* Data & Permissions Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-sm);
+      background: var(--surface-elevated);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 11px 13px;
+      border-bottom: 1.5px solid var(--border-light);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-sand);
+      color: var(--text-primary);
+      font-weight: 900;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td code {
+      background: var(--surface-sand);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      background: var(--surface-elevated);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-label {
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-email {
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: var(--cyan-dark);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    [data-theme="night"] .contact-email {
+      color: #7ED0EE;
+    }
+
+    .contact-email:hover {
+      text-decoration: underline;
+    }
+
+    .copy-feedback {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--emerald-dark);
+      margin-left: 6px;
+    }
+
+    [data-theme="night"] .copy-feedback {
+      color: #84DF96;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: rgba(255, 249, 236, 0.9);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    }
+
+    .back-top {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 900;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 840px) {
+      .content-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-card {
+        position: static;
+      }
+
+      .toc-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .toc-link {
+        background: var(--surface-elevated);
+        border-color: var(--border-light);
+        font-size: 0.82rem;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .hero,
+      .policy-doc {
+        padding: 20px 16px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+
+      .read-progress,
+      .hero-actions,
+      .toc-card,
+      .back-top,
+      #copyEmailBtn {
+        display: none !important;
+      }
+
+      .content-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hero,
+      .summary-card,
+      .policy-doc {
+        box-shadow: none !important;
+        background: #ffffff !important;
+        color: #111111 !important;
+        border-color: #333333 !important;
+      }
+
+      .hero h1,
+      .hero-sub,
+      .meta-strip {
+        color: #111111 !important;
+        text-shadow: none !important;
+      }
+
+      .footer {
+        color: #333333 !important;
+        text-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+
+  <div class="page-wrap" id="top">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-badge">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Maze Adventure • Legal &amp; Privacy</span>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn" id="themeToggle" aria-pressed="false">
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+            <span id="themeLabel">Night Mode</span>
+          </button>
+          <button type="button" class="btn btn-gold" id="printBtn">
+            <span aria-hidden="true">🖨️</span>
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="hero-sub">
+        Maze Adventure is built as a 100% offline puzzle game. Your progress, preferences, and gameplay stay directly on your device — we do not collect, sell, or transmit personal data.
+      </p>
+
+      <div class="meta-strip">
+        <span>App: <strong>Maze Adventure</strong></span>
+        <span>Package ID: <code>com.mazeadventure.labyrinth</code></span>
+        <span>Version: <strong>1.0.0</strong></span>
+        <span>Effective Date: <strong>December 30, 2026</strong></span>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Privacy Summary">
+      <article class="summary-card">
+        <span class="summary-pill pill-green">Zero Collection</span>
+        <h2>No Data Shared</h2>
+        <p>No accounts, logins, cloud sync, analytics, crash trackers, or advertising SDKs.</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-pill pill-gold">100% Offline</span>
+        <h2>On-Device SQLite</h2>
+        <p>Game progress, stars, coins, and settings are saved locally in <code>maze_adventure.db</code>.</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-pill pill-cyan">Optional Sensors</span>
+        <h2>Real-Time Tilt Only</h2>
+        <p>Tilt steering uses your accelerometer in memory when enabled and is never stored.</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-pill pill-green">Full Control</span>
+        <h2>Instant Reset</h2>
+        <p>Erase all saved game data anytime from Settings or by uninstalling the app.</p>
+      </article>
+    </section>
+
+    <div class="content-layout">
+      <nav class="toc-card" aria-label="Table of Contents">
+        <h2 class="toc-title">On This Page</h2>
+        <ul class="toc-list" id="tocList">
+          <li><a class="toc-link active" href="#overview">1. Overview</a></li>
+          <li><a class="toc-link" href="#local-data">2. Local Device Data</a></li>
+          <li><a class="toc-link" href="#permissions">3. Permissions &amp; Sensors</a></li>
+          <li><a class="toc-link" href="#third-party">4. Third-Party Services</a></li>
+          <li><a class="toc-link" href="#children">5. Children's Privacy</a></li>
+          <li><a class="toc-link" href="#data-control">6. Data Retention &amp; Reset</a></li>
+          <li><a class="toc-link" href="#changes">7. Policy Updates</a></li>
+          <li><a class="toc-link" href="#contact">8. Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <main class="policy-doc">
+        <section class="policy-section" id="overview">
+          <h2 class="section-heading"><span class="section-num">1</span>Overview</h2>
+          <p>
+            This Privacy Policy explains how <strong>Maze Adventure</strong> (package identifier <code>com.mazeadventure.labyrinth</code>) handles information when you install and play the mobile application on Android or iOS.
+          </p>
+          <p>
+            Maze Adventure is designed to work completely offline without requiring registration, an account, or an internet connection. We do <strong>not</strong> collect, transmit, rent, sell, or share any personal information or usage telemetry with ourselves or third parties.
+          </p>
+          <div class="callout">
+            <strong>Short version:</strong> Everything you do inside Maze Adventure stays on your device. No servers receive your name, gameplay activity, or sensor data.
+          </div>
+        </section>
+
+        <section class="policy-section" id="local-data">
+          <h2 class="section-heading"><span class="section-num">2</span>Information Stored Locally on Your Device</h2>
+          <p>
+            To save your game progress between sessions, Maze Adventure stores gameplay data strictly inside a local on-device SQLite database (<code>maze_adventure.db</code>). This data never leaves your device:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Local Data Category</th>
+                  <th>Purpose in Game</th>
+                  <th>Shared Off-Device?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Explorer Display Name</strong></td>
+                  <td>Optional local nickname displayed in your profile (defaults to <code>Explorer</code>).</td>
+                  <td>No — stored locally only</td>
+                </tr>
+                <tr>
+                  <td><strong>Progress &amp; Records</strong></td>
+                  <td>Unlocked levels, completion times, stars, scores, coin balance, unlocked hero skins, badges, and Endless Woods records.</td>
+                  <td>No — stored locally only</td>
+                </tr>
+                <tr>
+                  <td><strong>App Preferences</strong></td>
+                  <td>Sound effects, background music, haptics, control style (Joystick, D-Pad, Swipe, Buttons), and tilt steering settings.</td>
+                  <td>No — stored locally only</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="policy-section" id="permissions">
+          <h2 class="section-heading"><span class="section-num">3</span>Device Permissions &amp; Hardware Features</h2>
+          <p>
+            Maze Adventure only accesses hardware capabilities needed for optional controls, audio playback, and tactile feedback:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Feature / Permission</th>
+                  <th>How Maze Adventure Uses It</th>
+                  <th>Recorded or Sent?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Motion / Accelerometer</strong><br /><code>expo-sensors</code></td>
+                  <td>Used <em>only</em> if you turn on <strong>Mobile Gyro / Tilt Steering</strong> in Settings to move your character by tilting your device.</td>
+                  <td>No. Processed in real time in memory only.</td>
+                </tr>
+                <tr>
+                  <td><strong>Audio Playback</strong><br /><code>expo-audio</code><br />(<code>MODIFY_AUDIO_SETTINGS</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>RECORD_AUDIO</code>*)</td>
+                  <td>Plays bundled offline sound effects and background music during gameplay.</td>
+                  <td>No. <strong>*Maze Adventure does not access your microphone or record audio</strong>; <code>RECORD_AUDIO</code> is never used by the app.</td>
+                </tr>
+                <tr>
+                  <td><strong>Vibration / Haptics</strong><br /><code>expo-haptics</code></td>
+                  <td>Provides optional tactile bumps for pickups, walls, and buttons when enabled in Settings.</td>
+                  <td>No data is collected or read.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout callout-warn">
+            <strong>Microphone clarification:</strong> Although the Android audio dependency may declare standard audio permissions in the app package manifest, Maze Adventure contains no voice chat, audio recording, or microphone capture features and never listens to or records from your microphone.
+          </div>
+        </section>
+
+        <section class="policy-section" id="third-party">
+          <h2 class="section-heading"><span class="section-num">4</span>Third-Party Services, Analytics &amp; Ads</h2>
+          <p>
+            Maze Adventure does <strong>not</strong> integrate any third-party data-collection services:
+          </p>
+          <ul>
+            <li><strong>No Advertising SDKs:</strong> No banner ads, interstitials, rewarded video networks, or ad tracking identifiers (such as AAID/IDFA).</li>
+            <li><strong>No Analytics or Telemetry:</strong> No behavioral tracking, session recording, or remote crash reporting tools.</li>
+            <li><strong>No Social Logins or External APIs:</strong> No third-party accounts, leaderboards, or external network requests during gameplay.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="children">
+          <h2 class="section-heading"><span class="section-num">5</span>Children's Privacy</h2>
+          <p>
+            Because Maze Adventure operates offline and does not collect, store on remote servers, or share personal data from any user, it does not knowingly collect personal information from children under 13 (or the applicable age of consent in your jurisdiction).
+          </p>
+          <p>
+            There are no in-app purchases, external ad links, user-to-user chat, or online tracking features in the app. Parents and guardians can clear all locally stored profile names and progress directly on the device at any time.
+          </p>
+        </section>
+
+        <section class="policy-section" id="data-control">
+          <h2 class="section-heading"><span class="section-num">6</span>Data Retention &amp; How to Delete Your Data</h2>
+          <p>
+            Local game progress remains on your device only for as long as you keep it there. You have complete control to erase all saved data at any time:
+          </p>
+          <ul>
+            <li><strong>In-App Reset:</strong> Open <strong>Settings → Data Management → Reset Local Game Data</strong> and confirm to wipe saved stars, best times, coins, badges, unlocked trails, settings, and your local explorer name back to defaults.</li>
+            <li><strong>Device Removal:</strong> Uninstalling <strong>Maze Adventure</strong> or clearing the app's storage in your device's system settings permanently removes the local SQLite database.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="changes">
+          <h2 class="section-heading"><span class="section-num">7</span>Changes to This Privacy Policy</h2>
+          <p>
+            If future versions of Maze Adventure introduce new features (for example, cloud saves, leaderboards, or optional online services), we will update this Privacy Policy before those features take effect and revise the <strong>Effective Date</strong> at the top of this page.
+          </p>
+        </section>
+
+        <section class="policy-section" id="contact">
+          <h2 class="section-heading"><span class="section-num">8</span>Contact Us</h2>
+          <p>
+            If you have any questions or feedback about this Privacy Policy or how Maze Adventure handles device permissions and local storage, please contact the developer:
+          </p>
+          <div class="contact-box">
+            <div>
+              <div class="contact-label">Developer Support Email</div>
+              <a class="contact-email" id="contactEmailLink" href="mailto:support@example.com">support@example.com</a>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+            </div>
+            <button type="button" class="btn" id="copyEmailBtn">
+              <span aria-hidden="true">📋</span>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      Maze Adventure • Package <code>com.mazeadventure.labyrinth</code> • Offline-First Puzzle Game
+    </footer>
+  </div>
+
+  <button type="button" class="btn btn-gold back-top" id="backTopBtn" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+    <span>Top</span>
+  </button>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const themeIcon = document.getElementById('themeIcon');
+      const themeLabel = document.getElementById('themeLabel');
+      const printBtn = document.getElementById('printBtn');
+      const backTopBtn = document.getElementById('backTopBtn');
+      const readProgress = document.getElementById('readProgress');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const contactEmailLink = document.getElementById('contactEmailLink');
+      const copyFeedback = document.getElementById('copyFeedback');
+      const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+      const sections = Array.from(document.querySelectorAll('.policy-section'));
+
+      // Theme toggle with localStorage persistence (safe fallback if blocked)
+      function applyTheme(theme) {
+        const isNight = theme === 'night';
+        if (isNight) {
+          root.setAttribute('data-theme', 'night');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        themeToggle.setAttribute('aria-pressed', String(isNight));
+        themeIcon.textContent = isNight ? '☀️' : '🌙';
+        themeLabel.textContent = isNight ? 'Day Parchment' : 'Night Mode';
+      }
+
+      try {
+        const savedTheme = localStorage.getItem('maze_privacy_theme');
+        if (savedTheme === 'night') {
+          applyTheme('night');
+        }
+      } catch (err) {
+        // Ignore storage errors in restricted contexts
+      }
+
+      themeToggle.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'night' ? 'day' : 'night';
+        applyTheme(next);
+        try {
+          localStorage.setItem('maze_privacy_theme', next);
+        } catch (err) {
+          // Ignore storage errors
+        }
+      });
+
+      // Print / Save PDF
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+
+      // Copy support email
+      copyEmailBtn.addEventListener('click', function () {
+        const email = contactEmailLink.textContent.trim();
+        function showCopied(msg) {
+          copyFeedback.textContent = msg;
+          setTimeout(function () {
+            copyFeedback.textContent = '';
+          }, 2200);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(
+            function () { showCopied('Copied!'); },
+            function () { showCopied('Select email to copy'); }
+          );
+        } else {
+          showCopied('Select email to copy');
+        }
+      });
+
+      // Reading progress & Back-to-top visibility
+      function updateScrollUI() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        readProgress.style.width = pct.toFixed(1) + '%';
+
+        if (scrollTop > 280) {
+          backTopBtn.classList.add('visible');
+        } else {
+          backTopBtn.classList.remove('visible');
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      backTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Active Table of Contents tracking
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                tocLinks.forEach(function (link) {
+                  link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+                });
+              }
+            });
+          },
+          { rootMargin: '-20% 0px -65% 0px', threshold: 0.05 }
+        );
+
+        sections.forEach(function (section) {
+          observer.observe(section);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
